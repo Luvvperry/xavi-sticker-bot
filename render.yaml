@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: xavi-sticker-bot
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    autoDeploy: true
